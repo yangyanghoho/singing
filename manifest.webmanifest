@@ -1,0 +1,26 @@
+{
+  "name": "开嗓 · 流行演唱练习",
+  "short_name": "开嗓",
+  "description": "流行唱法的声乐知识卡片与练声工具：带钢琴参考音的练声、实时音准反馈、音域测试、节拍器、选调助手",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f4ff",
+  "theme_color": "#7a5af8",
+  "categories": ["education", "music", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "每日训练", "url": "./#routine" },
+    { "name": "调音器", "url": "./#tool/tuner" },
+    { "name": "音域测试", "url": "./#tool/range" },
+    { "name": "节拍器", "url": "./#tool/metro" }
+  ]
+}
